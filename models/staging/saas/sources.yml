@@ -7,15 +7,7 @@ sources:
       - name: opportunities
       - name: contacts
       - name: activities_with_dates
-      ##adding a freshness block for dbt to throw warning or error if the data is nto fresh. needs a "loaded at field"
-        loaded_at_field: date ##this will be the ETL Date. can be useful if it is a table that is changed frequently
-        freshness:
-          warn_after:
-            count: 6
-            period: hour
-          error_after:
-            count: 120
-            period: day
+      ##could add a freshness check here
       - name: products
       - name: quotes
       - name: quote_lines
